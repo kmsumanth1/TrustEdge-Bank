@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Login | TrustEdge Bank</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Main CSS -->
+     <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+<header>
+    <img src="img/TrustEdgelogo.png"
+         alt="TrustEdge Bank Logo"
+         class="bank-logo">
+
+    <nav>
+    <a href="index.html">Home</a> |
+    <a href="personal.html">Personal Banking</a> |
+    <a href="business.html">Business Banking</a> |
+    <a href="loans.html">Loans</a> |
+    <a href="cards.html">Cards</a> |
+    <a href="digital.html">Digital Banking</a> |
+    <a href="security.html">Security</a> |
+    <a href="support.html">Support</a> |
+    <a href="login.html" id="loginLink">Login</a> |
+    <a href="dashboard.html" id="dashboardLink" style="display:none;">Dashboard</a> |
+    <a href="#" id="logoutLink" style="display:none;">Logout</a>
+</nav>
+
+    
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>Secure Login</h1>
+        <p>
+            Access your TrustEdge Bank account securely
+            using your registered credentials.
+        </p>
+    </div>
+
+    <div class="hero-image"
+         style="background-image: url('img/login.png');">
+    </div>
+</section>
+
+<!-- ================= LOGIN FORM ================= -->
+<section>
+
+    <h2>TrustEdge NetBanking Login</h2>
+
+  <form id="loginForm" novalidate>
+
+    <label for="username">Customer ID / Username</label>
+    <input
+        type="text"
+        id="username"
+        name="username"
+        placeholder="Enter your Customer ID or Username"
+        required
+        autocomplete="username"
+    >
+
+    <label for="password">Password</label>
+    <input
+        type="password"
+        id="password"
+        name="password"
+        placeholder="Enter your password"
+        required
+        autocomplete="current-password"
+    >
+
+    <!-- Inline validation / success message -->
+    <div class="form-message" id="loginMessage"></div>
+
+    <button type="submit">Login Securely</button>
+
+</form>
+
+
+    <p style="text-align:center; margin-top:15px;">
+        <a href="forgot-password.html">Forgot Password?</a> |
+        <a href="register.html">First Time User?</a>
+    </p>
+
+</section>
+
+<!-- ================= SECURITY NOTE ================= -->
+<section>
+    <h2>Security Notice</h2>
+    <ul>
+        <li>Never share your login credentials with anyone</li>
+        <li>TrustEdge Bank never asks for passwords via email or phone</li>
+        <li>Ensure you are accessing the official website</li>
+        <li> For your security, always log out after completing your session
+        and avoid accessing your account on public devices.</li>
+    </ul>
+</section>
+
+
+
+<!-- ================= FOOTER ================= -->
+<footer>
+    <p>© 2026 TrustEdge Bank. All rights reserved.</p>
+
+    <nav>
+        <a href="Privacy.html">Privacy Policy</a> |
+        <a href="Terms_Conditions.html">Terms & Conditions</a> |
+        <a href="Disclaimer.html">Disclaimer</a> |
+        <a href="RBICompliance.html">RBI Compliance</a>
+    </nav>
+</footer>
+
+<script src="js/api.js"></script>
+<script src="js/auth.js"></script>
+<script src="js/forms.js"></script>
+<script src="js/nav.js"></script>
+</body>
+</html>

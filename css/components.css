@@ -1,0 +1,184 @@
+/* =================================================
+   GRID SYSTEMS
+================================================= */
+.cards-grid,
+.offers-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+/* =================================================
+   CONTENT BOXES / CARDS
+================================================= */
+.data-card,
+.offer-card {
+    background-color: #ffffff;
+    padding: 22px;
+    border-radius: 8px;
+    border-left: 5px solid #003366;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+.data-card h3,
+.offer-card h3 {
+    margin-bottom: 10px;
+    color: #003366;
+}
+
+/* =================================================
+   SECTION WITH IMAGE (TEXT + IMAGE COLUMN)
+================================================= */
+.section-flex {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.section-text {
+    width: 55%;
+}
+
+.section-image {
+    width: 45%;
+}
+
+.section-image img {
+    width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+}
+
+/* =================================================
+   HERO BUTTONS (REAL BUTTON LOOK)
+================================================= */
+.hero-buttons {
+    margin-top: 25px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 26px;
+    border-radius: 6px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+/* Primary Button */
+.btn-primary {
+    background-color: #caa03d;
+    color: #003366;
+}
+
+.btn-primary:hover {
+    background-color: #ffffff;
+    transform: translateY(-2px);
+}
+
+/* Secondary Button */
+.btn-secondary {
+    border: 2px solid #ffffff;
+    color: #ffffff;
+}
+
+.btn-secondary:hover {
+    background-color: #ffffff;
+    color: #003366;
+    transform: translateY(-2px);
+}
+
+/* =================================================
+   QUICK ACTIONS (HOME PAGE)
+================================================= */
+.quick-actions {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+}
+
+.quick-actions li {
+    background-color: #ffffff;
+    border-left: 5px solid #003366;
+    border-radius: 6px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.quick-actions li a {
+    display: block;
+    padding: 16px 20px;
+    text-decoration: none;
+    color: #003366;
+    font-weight: 600;
+}
+
+/* =================================================
+   ALTERNATE SECTION BACKGROUND
+================================================= */
+.alt-section {
+    background-color: #f9fafb;
+}
+
+/* =================================================
+   RESPONSIVE SAFETY
+================================================= */
+@media (max-width: 900px) {
+
+    .section-flex {
+        flex-direction: column;
+    }
+
+    .section-text,
+    .section-image {
+        width: 100%;
+    }
+
+    .hero-buttons {
+        text-align: center;
+    }
+}
+/* ================= CARD SECTION (TEXT LEFT, CARD RIGHT) ================= */
+.card-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    margin-top: 40px;
+}
+
+/* Left side text */
+.card-text {
+    width: 55%;
+}
+
+/* Right side image */
+.card-image {
+    width: 45%;
+    display: flex;
+    justify-content: flex-end; /* 🔥 THIS IS THE FIX */
+}
+
+/* Card image itself */
+.card-image img {
+    width: 100%;
+    max-width: 380px;
+    border-radius: 18px;
+    box-shadow: 0 20px 35px rgba(0, 0, 0, 0.25);
+}
+@media (max-width: 900px) {
+    .card-section {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .card-text,
+    .card-image {
+        width: 100%;
+    }
+
+    .card-image {
+        justify-content: center;
+    }
+}
